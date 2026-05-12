@@ -35,5 +35,6 @@ For a detailed explanation on how things work, check out the [guide](http://vuej
 Deploy the example using [Vercel](https://vercel.com):
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/import/project?template=https://github.com/danangekal/wedding-invitation)
+[![Deploy to PandaStack](https://dashboard.pandastack.io/deploy-button.svg)](https://dashboard.pandastack.io/deploy?repo=danangekal/wedding-invitation&type=static&buildCmd=npm+run+build&outputDir=dist)
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
